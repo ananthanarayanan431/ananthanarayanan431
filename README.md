@@ -1,15 +1,27 @@
-## 🧠 About Me
+<div align="center">
 
-I'm a **Product Engineer at [Oraczen](https://oraczen.ai)** in Hyderabad, building production AI systems: ReAct and multi-agent architectures with LangGraph, RAG pipelines, LLM-as-a-Judge evaluation, and real-time voice agents over WebRTC. Before that I was a Software Engineer at Launch Ventures. I like taking new protocols and frameworks (MCP, A2A, LangGraph, DSPy) apart to see how they work, then shipping small, focused projects with what I learn.
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027%2C50:203A43%2C100:2C5364&height=180&section=header&text=Anantha%20Narayanan&fontSize=42&fontColor=ffffff&fontAlignY=36&desc=Founder%20%40%20AgentDrops%20%E2%80%94%20we%20experiment%20first%2C%20then%20we%20drop%20it%20for%20you&descSize=16&descAlignY=58" alt="header banner"/>
 
-- 🏗️ At work I've shipped a ReAct Text-to-SQL agent, a deep-research multi-agent system, and WebRTC voice agents with long-term memory
-- 🔭 Currently building **[MentorAgents](https://github.com/ananthanarayanan431/mentoragent)**, chat with AI mentors modelled on real experts, alongside **[Promptly](https://github.com/ananthanarayanan431/promptly)**
+[![AgentDrops](https://img.shields.io/badge/Founder-AgentDrops-000000?style=for-the-badge&logo=rocket&logoColor=white)](https://agentdrops.tech/)
+[![Website](https://img.shields.io/badge/ananthanarayanan.com-4A9DFF?style=for-the-badge&logo=googlechrome&logoColor=white)](https://ananthanarayanan.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/rananthanarayananofficial)
+
+</div>
+
+## 👋 About Me
+
+I'm the **founder of [AgentDrops](https://agentdrops.tech/)**, a research-first AI company in Hyderabad. We build agentic products, voice agents and custom software, and every one of them starts as a written experiment in our lab before any production code is written.
+
+Most AI projects jump from a demo straight to a deadline and skip the step that answers *"does this actually work?"*. That step is the whole company: we define success in numbers, test models and architectures on real cases, and only ship when the evidence says go. A fast "no" counts as a result too.
+
+Before AgentDrops I was a Software Engineer at Launch Ventures. I like taking new protocols and frameworks (MCP, A2A, LangGraph, DSPy) apart to see how they work, then shipping small, focused projects with what I learn.
+
+- 🚀 Building **[AgentDrops](https://agentdrops.tech/)**: agents, voice and software, proven in the lab before they ship
+- 🔭 Side projects: **[MentorAgents](https://github.com/ananthanarayanan431/mentoragent)** and **[Promptly](https://github.com/ananthanarayanan431/promptly)**
 - 🌱 Exploring knowledge-graph memory (FalkorDB, Cognee), Google's ADK, and medallion data platforms on ClickHouse
 - 🧩 90 public repos spanning GenAI agents, RAG systems, full-stack apps, and hands-on ML fundamentals
 - ✍️ I write about what I build on [Medium](https://medium.com/@ananthanarayanan431)
-- 🌐 More about me at **[ananthanarayanan.com](https://ananthanarayanan.com)**
-- 📫 Reach me at [me@ananthanarayanan.com](mailto:me@ananthanarayanan.com) or on any of the socials below
-- ⚡ Fun fact: my most-starred repo is a LangChain project collection with 100+ ⭐
+- 📫 Reach me at [me@ananthanarayanan.com](mailto:me@ananthanarayanan.com), or [start an experiment with AgentDrops](https://agentdrops.tech/contact/)
 
 <div align="center">
 
@@ -20,7 +32,30 @@ I'm a **Product Engineer at [Oraczen](https://oraczen.ai)** in Hyderabad, buildi
 
 <br/>
 
-## 🚀 Currently Building
+## 🧪 AgentDrops
+
+> **We experiment first. Then we drop it for you.**
+
+| What we build | |
+|---|---|
+| 🤖 **[Agentic products](https://agentdrops.tech/services/#agentic-products)** | Agents that take a goal, use your tools and data, and finish real work |
+| 🎙️ **[Voice agents](https://agentdrops.tech/services/#voice-agents)** | Answer, qualify, book and follow up, and know when to hand the call to a person |
+| 🧱 **[Custom software](https://agentdrops.tech/services/#custom-software)** | Web platforms, internal tools, mobile apps and APIs on typed stacks your team can own |
+| 🔬 **[Applied research](https://agentdrops.tech/services/#applied-research)** | Feasibility sprints, model evaluations and prototypes for teams that need evidence before a budget |
+| ⚙️ **[AI automation](https://agentdrops.tech/services/#automation)** | Workflow automation, document AI and retrieval over your own knowledge, monitored once live |
+
+**How every project runs:**
+
+```
+01 Question  →  02 Experiment  →  03 Evidence  →  04 Build  →  05 Drop  →  06 Measure
+                                  (go / no-go)
+```
+
+Every experiment states its question, success line and kill rule before it runs. Failed experiments get reported, not hidden. Clients own the code, prompts, eval sets and docs. → **[Inside the lab](https://agentdrops.tech/lab/)**
+
+<br/>
+
+## 🔭 Side Projects
 
 | Project | Description |
 |---|---|
