@@ -96,7 +96,7 @@ def main():
 
     rows = [
         ("OS", "Linux / macOS"),
-        ("Role", "Founder, AgentDrops"),
+        ("Role", "Building AgentDrops"),
         ("Host", "agentdrops.tech, Hyderabad"),
         ("Editor", "VS Code"),
         ("", ""),

@@ -1,8 +1,8 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027%2C50:203A43%2C100:2C5364&height=180&section=header&text=Anantha%20Narayanan&fontSize=42&fontColor=ffffff&fontAlignY=36&desc=Founder%20%40%20AgentDrops%20%E2%80%94%20we%20experiment%20first%2C%20then%20we%20drop%20it%20for%20you&descSize=16&descAlignY=58" alt="header banner"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027%2C50:203A43%2C100:2C5364&height=180&section=header&text=Anantha%20Narayanan&fontSize=42&fontColor=ffffff&fontAlignY=36&desc=Building%20AgentDrops%20%E2%80%94%20we%20experiment%20first%2C%20then%20we%20drop%20it%20for%20you&descSize=16&descAlignY=58" alt="header banner"/>
 
-[![AgentDrops](https://img.shields.io/badge/Founder-AgentDrops-000000?style=for-the-badge&logo=rocket&logoColor=white)](https://agentdrops.tech/)
+[![AgentDrops](https://img.shields.io/badge/Building-AgentDrops-000000?style=for-the-badge&logo=rocket&logoColor=white)](https://agentdrops.tech/)
 [![Website](https://img.shields.io/badge/ananthanarayanan.com-4A9DFF?style=for-the-badge&logo=googlechrome&logoColor=white)](https://ananthanarayanan.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/rananthanarayananofficial)
 
@@ -10,7 +10,7 @@
 
 ## 👋 About Me
 
-I'm the **founder of [AgentDrops](https://agentdrops.tech/)**, a research-first AI company in Hyderabad. We build agentic products, voice agents and custom software, and every one of them starts as a written experiment in our lab before any production code is written.
+I'm **building [AgentDrops](https://agentdrops.tech/)**, a research-first AI company in Hyderabad. We build agentic products, voice agents and custom software, and every one of them starts as a written experiment in our lab before any production code is written.
 
 Most AI projects jump from a demo straight to a deadline and skip the step that answers *"does this actually work?"*. That step is the whole company: we define success in numbers, test models and architectures on real cases, and only ship when the evidence says go. A fast "no" counts as a result too.
 
