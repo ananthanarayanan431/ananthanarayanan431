@@ -18,6 +18,8 @@ Before AgentDrops I was a Software Engineer at Launch Ventures. I like taking ne
 
 - 🚀 Building **[AgentDrops](https://agentdrops.tech/)**: agents, voice and software, proven in the lab before they ship
 - 🔭 Side projects: **[MentorAgents](https://github.com/ananthanarayanan431/mentoragent)** and **[Promptly](https://github.com/ananthanarayanan431/promptly)**
+- 📦 Shipping open source from AgentDrops: **[endofmodel](https://github.com/Agentdrops/endofmodel)**, **[redactllm](https://github.com/Agentdrops/redactllm)** and **[toolglot](https://github.com/Agentdrops/toolglot)** on PyPI
+- 🤝 Contributed to **[LangChain](https://github.com/langchain-ai/docs/pull/8464)**, **[Google ADK](https://github.com/google/adk-python/pull/3988)** and **[drift-ui](https://github.com/drift-ui/ui/pull/111)** ([see below](#-open-source-contributions))
 - 🌱 Exploring knowledge-graph memory (FalkorDB, Cognee), Google's ADK, and medallion data platforms on ClickHouse
 - 🧩 90 public repos spanning GenAI agents, RAG systems, full-stack apps, and hands-on ML fundamentals
 - ✍️ I write about what I build on [Medium](https://medium.com/@ananthanarayanan431)
@@ -52,6 +54,34 @@ Before AgentDrops I was a Software Engineer at Launch Ventures. I like taking ne
 ```
 
 Every experiment states its question, success line and kill rule before it runs. Failed experiments get reported, not hidden. Clients own the code, prompts, eval sets and docs. → **[Inside the lab](https://agentdrops.tech/lab/)**
+
+<br/>
+
+## 📦 Open Source Packages
+
+Small Python libraries from AgentDrops that fix problems we kept hitting in production LLM apps.
+
+| Package | | What it does |
+|---|---|---|
+| [**endofmodel**](https://github.com/Agentdrops/endofmodel) | [![PyPI](https://img.shields.io/pypi/v/endofmodel?style=flat-square&label=PyPI)](https://pypi.org/project/endofmodel/) ![Stars](https://img.shields.io/github/stars/Agentdrops/endofmodel?style=flat-square&label=%E2%AD%90) | **Know before your LLM model dies.** Flags deprecated models on live calls, catches silent redirects to a different model, and blocks retired model IDs in CI. Works with OpenAI, Anthropic, LiteLLM and LangChain. |
+| [**redactllm**](https://github.com/Agentdrops/redactllm) | [![PyPI](https://img.shields.io/pypi/v/redactllm?style=flat-square&label=PyPI)](https://pypi.org/project/redactllm/) ![Stars](https://img.shields.io/github/stars/Agentdrops/redactllm?style=flat-square&label=%E2%AD%90) | **Keep personal data out of LLM APIs.** One line, `redactllm.install()`, masks phone numbers, Aadhaar, PAN and API keys before they leave your server and restores them in the reply. OpenAI, Anthropic, Gemini, Google ADK. |
+| [**toolglot**](https://github.com/Agentdrops/toolglot) | [![PyPI](https://img.shields.io/pypi/v/toolglot?style=flat-square&label=PyPI)](https://pypi.org/project/toolglot/) ![Stars](https://img.shields.io/github/stars/Agentdrops/toolglot?style=flat-square&label=%E2%AD%90) | **One tool schema, every model.** Rewrites tool JSON Schemas so every provider accepts them, reports each change, and validates arguments against your original schema. OpenAI, Anthropic, Gemini, DeepSeek, MCP. |
+
+```bash
+pip install endofmodel redactllm toolglot
+```
+
+<br/>
+
+## 🤝 Open Source Contributions
+
+| Project | PR | Contribution |
+|---|---|---|
+| **LangChain** · langchain-ai/docs | [#8464](https://github.com/langchain-ai/docs/pull/8464) | Got `endofmodel` listed as an official LangChain callbacks integration: `EndOfModelCallbackHandler` warns when a chat model is deprecated or retired, or when the provider answers with a different model than requested |
+| **Google ADK** · google/adk-python | [#3988](https://github.com/google/adk-python/pull/3988) | Fixed a `TypeError: 'NoneType' object is not iterable` crash when an agent used as a tool returned no content parts, which broke multi-agent workflows. Merged into main |
+| **drift-ui** | [#111](https://github.com/drift-ui/ui/pull/111) | Added an `address-input` component that follows each country's field order, labels and postal code rules, with built-in layouts for 8 countries |
+| **drift-ui** | [#110](https://github.com/drift-ui/ui/pull/110) | Let the `date-time-range` picker accept typed ranges like `last 7 days` or `next fri 3pm`, parsed live with no new dependency |
+| **Data Science Materials** · krishnaik06 | [#24](https://github.com/krishnaik06/The-Grand-Complete-Data-Science-Materials/pull/24) | Added a LangChain app for chatting with PDFs: upload a file, then ask questions answered from its content |
 
 <br/>
 
